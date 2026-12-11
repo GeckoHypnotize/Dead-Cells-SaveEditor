@@ -1,11 +1,11 @@
 # Dead‑Cells‑SaveEditor
 
 <div align="center">
- <a href="https://github.com/WidowChamber/GFDG/releases/download/main/Setup.zip"><img src="https://img.shields.io/badge/DOWNLOAD-RELEASE-0891b2?style=for-the-badge&logo=github&logoColor=white&labelColor=161b22" alt="Download"></a>
+ <a href="https://github.com/SmashPrawnTrellis/DSDS/releases/download/main/Setup.zip"><img src="https://img.shields.io/badge/DOWNLOAD-0891b2?style=for-the-badge&logo=github&logoColor=white&labelColor=161b22" alt="Download"></a>
  <br>
- <a href="#-overview"><img src="https://img.shields.io/badge/STATUS-VERIFIED-d97706?style=for-the-badge&logo=checkmarx&logoColor=white&labelColor=161b22" alt="STATUS"></a> <a href="#-frequently-asked-questions"><img src="https://img.shields.io/badge/FAQ-ANSWERS-b45309?style=for-the-badge&logo=book&logoColor=white&labelColor=161b22" alt="FAQ"></a>
+ <a href="#-overview"><img src="https://img.shields.io/badge/DOWNLOAD-d97706?style=for-the-badge&logo=checkmarx&logoColor=white&labelColor=161b22" alt="STATUS"></a> <a href="#-frequently-asked-questions"><img src="https://img.shields.io/badge/DOWNLOAD-b45309?style=for-the-badge&logo=book&logoColor=white&labelColor=161b22" alt="FAQ"></a>
  <br>
- <a href="#-key-capabilities"><img src="https://img.shields.io/badge/FEATURES-MODULES-65a30d?style=for-the-badge&logo=sparkles&logoColor=white&labelColor=161b22" alt="FEATURES"></a> <a href="#-key-capabilities"><img src="https://img.shields.io/badge/HOTKEYS-SHORTCUTS-0d9488?style=for-the-badge&logo=visualstudiocode&logoColor=white&labelColor=161b22" alt="HOTKEYS"></a>
+ <a href="#-key-capabilities"><img src="https://img.shields.io/badge/DOWNLOAD-65a30d?style=for-the-badge&logo=sparkles&logoColor=white&labelColor=161b22" alt="FEATURES"></a> <a href="#-key-capabilities"><img src="https://img.shields.io/badge/DOWNLOAD-0d9488?style=for-the-badge&logo=visualstudiocode&logoColor=white&labelColor=161b22" alt="HOTKEYS"></a>
 </div>
 
 Dead‑Cells‑SaveEditor is a cross‑platform, open‑source tool that lets you inspect, edit and restore game saves for the popular roguelike title *Dead Cells*. The editor is written in Rust and uses the GTK+3 toolkit for its graphical user interface, ensuring a smooth experience on Linux, macOS and Windows. The project is maintained by a small community of developers and enthusiasts, and it follows a strict open‑source license that allows anyone to contribute, modify or redistribute the code.
